@@ -1,0 +1,19 @@
+.optimized-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px; /* optional for nice rounded corners */
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.hero-container {
+  width: 100%;
+  margin-bottom: 40px;
+}
